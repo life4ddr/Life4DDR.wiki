@@ -4,7 +4,7 @@ This article describes the data that the LIFE4 app has to work with, how it gets
 **Songs/Charts** describe the different songs and their associated charts within DDR itself.
 - Song information contains the song's title, artist, original mix, and contain a collection of Charts (one-to-many).
 - Chart information contains the chart's style, difficulty class, and difficulty number, and is associated with a Song.
-- This information is provided by the `songs.csv` data file and can be updated remotely (see [Data Updates and Versioning](##data-updates-and-versioning)).
+- This information is provided by the `songs.csv` data file and can be updated remotely (see [Data Updates and Versioning](#data-updates-and-versioning)).
 - Songs and Charts use database tables `SongInfo` and `ChartInfo`, and expose the DB view `DetailedChartInfo` which bundles the associated Song information with one of its specific Charts.
 
 **Chart Results** describe the scores that a particular user has on a particular Chart.  They can be thought of as a user's "high scores".
@@ -16,7 +16,7 @@ This article describes the data that the LIFE4 app has to work with, how it gets
 **Ranks** describe the goals for every rank in the LIFE4 system.
 - Rank information contains a list of goals that are identified by IDs, and lists of supported game versions that map to the goal sets that game is asking for.
 - The information describing a single Rank's requirements includes the play style the goal applies to (currently always SINGLE), the number of items the user needs to get (if not all of them), a goals list the user can pick and choose from, and a mandatory goals list that must all be completed.
-- This information is provided by the `ranks.json` data file and can be updated remotely (see [Data Updates and Versioning](##data-updates-and-versioning)).
+- This information is provided by the `ranks.json` data file and can be updated remotely (see [Data Updates and Versioning](#data-updates-and-versioning)).
 - Rank definitions don't use the database.
 
 **Goal States** describe the state of a particular goal within the LIFE4 ranking system (such as "Score 900,000 on a L14").
@@ -28,7 +28,7 @@ This article describes the data that the LIFE4 app has to work with, how it gets
 - Trial information contains the name and difficulty of the Trial, the songs that make up the Trial, and the goals required for each of the different ranks the Trial supports.
 - **Placements** use the same structure as Trials, but lack goal breakdowns and instead contain the class the user would start at given an adequate performance.
 - **Events** contain rank bracket information instead of goal breakdowns for individual ranks.
-- This information is provided by the `trials.json` and `placements.json` data files, and `trials.json` can be updated remotely (see [Data Updates and Versioning](##data-updates-and-versioning)).
+- This information is provided by the `trials.json` and `placements.json` data files, and `trials.json` can be updated remotely (see [Data Updates and Versioning](#data-updates-and-versioning)).
 - Trial definitions don't use the database.
 
 **Trial Results** describe the scores that a particular user got across a specific LIFE4 Trial run.
@@ -43,7 +43,7 @@ This article describes the data that the LIFE4 app has to work with, how it gets
   - `group`s contain information about an unlock group, how they're unlocked (if at all), and the songs that it contains.
   - `list`s generally correspond to a machine's setup and are selectable by the player, such as "Gold Cab A3" or "US White Cab A20".
   - `list`s contain information about the setup to identify it, the game version it's based on, a `groups` list of unlockable items, and a `locked_groups` list of completely ignored items.
-- This information is provided by the `ignore_lists.json` data file and can be updated remotely (see [Data Updates and Versioning](##data-updates-and-versioning)).
+- This information is provided by the `ignore_lists.json` data file and can be updated remotely (see [Data Updates and Versioning](#data-updates-and-versioning)).
 - The selected ignore list is stored by ID in Settings.  It does not use the database.
 
 **Partial Difficulties** TODO

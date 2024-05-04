@@ -59,7 +59,7 @@ The LIFE4 app is set up with a versioning and remote updating system that ensure
   - If cached data exists, but the version is behind the bundled version, the cached data is discarded.
   - Otherwise, the cached data becomes the primary data.
 - Third, the app requests the remote version of the same data.
-  - If the remote data is a higher version than the primary data, the remote data is cached to be read later.
+  - If the remote data is a higher version than the primary data, the remote data is cached to be read later and becomes the primary data.
 
 Each data file has up to two version numbers: `version` and `major_version`.
 - An updated `version` number indicates the data is newer and should be used.
